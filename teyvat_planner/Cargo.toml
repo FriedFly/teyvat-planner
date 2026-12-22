@@ -1,8 +1,0 @@
-[package]
-name = "teyvat_planner"
-version = "0.1.0"
-edition = "2021"
-rust-version = "1.85"
-
-[dependencies]
-eframe = { version = "0.29", features = ["persistence"] }
