@@ -1,0 +1,16 @@
+TEYVAT PLANNER - WINDOWS EXE BUILD
+
+This project includes a GitHub Actions workflow at:
+.github/workflows/build-windows.yml
+
+To build without installing Rust or Visual Studio on your own PC:
+1. Create a new GitHub repository.
+2. Upload the CONTENTS of this folder to the repository (Cargo.toml, Cargo.lock, src/, and .github/).
+3. Open the repository's Actions tab.
+4. Select "Build Windows EXE" and click "Run workflow" if it has not started automatically.
+5. Wait for the workflow to finish successfully.
+6. Open the completed workflow run and download the "Teyvat-Planner-Windows" artifact.
+7. Extract the downloaded ZIP. It contains teyvat_planner.exe.
+
+The build is for 64-bit Windows (x86_64). The release build hides the console window,
+as configured in src/main.rs.
